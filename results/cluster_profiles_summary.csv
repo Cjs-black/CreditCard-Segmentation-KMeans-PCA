@@ -1,0 +1,9 @@
+Cluster,Perfil,Clientes,Porcentaje_Total,Mediana_Compras,Mediana_Pago_Unico,Mediana_Cuotas,Mediana_Adelantos,Mediana_Saldo,Mediana_Pagos,Mediana_Num_Compras,Mediana_Frec_Compra,Mediana_Pago_Completo
+G1,Adelantos y pocas compras,2519,28.15,0.0,0.0,0.0,1359.18,1631.39,866.87,0.0,0.0,0.0
+G2,Actividad limitada y pagos nulos,278,3.11,77.42,0.0,0.0,0.0,39.72,0.0,1.0,0.09,0.0
+G3,Compras en cuotas,1274,14.23,309.45,0.0,295.58,0.0,95.07,400.78,10.0,0.75,0.0
+G4,Compras de pago único,1101,12.3,370.0,363.71,0.0,0.0,372.71,534.74,3.0,0.17,0.0
+G5,Cuotas y pago completo frecuente,681,7.61,386.0,0.0,367.44,0.0,33.73,475.35,10.0,0.83,0.82
+G6,Compras y adelantos,1336,14.93,967.94,387.39,416.45,1361.73,2250.26,1657.09,16.0,0.83,0.0
+G7,Compras frecuentes y saldo elevado,1157,12.93,1684.29,890.9,546.51,0.0,1179.16,1453.12,25.0,0.92,0.0
+G8,Compras altas y pago completo frecuente,604,6.75,2013.32,1134.12,588.95,0.0,182.78,2031.9,26.0,1.0,0.9

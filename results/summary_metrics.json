@@ -1,0 +1,207 @@
+{
+  "dataset": {
+    "rows": 8950,
+    "columns": 18,
+    "missing_total_raw": 314,
+    "missing_after_clean": 0,
+    "duplicate_rows": 0,
+    "cash_advance_freq_gt_1": 8,
+    "purchases_identity_match_pct": 99.79
+  },
+  "model": {
+    "features": [
+      "BALANCE",
+      "ONEOFF_PURCHASES",
+      "INSTALLMENTS_PURCHASES",
+      "CASH_ADVANCE",
+      "PAYMENTS",
+      "PURCHASES_FREQUENCY",
+      "PRC_FULL_PAYMENT"
+    ],
+    "monetary_log1p": [
+      "BALANCE",
+      "ONEOFF_PURCHASES",
+      "INSTALLMENTS_PURCHASES",
+      "CASH_ADVANCE",
+      "PAYMENTS"
+    ],
+    "random_state": 42,
+    "best_k_silhouette": 8,
+    "best_k_davies_bouldin": 8,
+    "inertia": 19449.2942,
+    "silhouette": 0.326,
+    "davies_bouldin": 1.1363,
+    "iterations": 8
+  },
+  "pca": {
+    "pc1_variance_pct": 36.62,
+    "pc2_variance_pct": 25.67,
+    "cumulative_2d_pct": 62.29,
+    "cumulative_5d_pct": 93.33,
+    "explained_variance_pct": [
+      36.62,
+      25.67,
+      13.17,
+      11.63,
+      6.24,
+      4.23,
+      2.44
+    ]
+  },
+  "clusters": {
+    "G1": {
+      "Perfil": "Adelantos y pocas compras",
+      "Clientes": 2519,
+      "Porcentaje_Total": 28.15,
+      "Mediana_Compras": 0.0,
+      "Mediana_Pago_Unico": 0.0,
+      "Mediana_Cuotas": 0.0,
+      "Mediana_Adelantos": 1359.18,
+      "Mediana_Saldo": 1631.39,
+      "Mediana_Pagos": 866.87,
+      "Mediana_Num_Compras": 0.0,
+      "Mediana_Frec_Compra": 0.0,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G2": {
+      "Perfil": "Actividad limitada y pagos nulos",
+      "Clientes": 278,
+      "Porcentaje_Total": 3.11,
+      "Mediana_Compras": 77.42,
+      "Mediana_Pago_Unico": 0.0,
+      "Mediana_Cuotas": 0.0,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 39.72,
+      "Mediana_Pagos": 0.0,
+      "Mediana_Num_Compras": 1.0,
+      "Mediana_Frec_Compra": 0.09,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G3": {
+      "Perfil": "Compras en cuotas",
+      "Clientes": 1274,
+      "Porcentaje_Total": 14.23,
+      "Mediana_Compras": 309.45,
+      "Mediana_Pago_Unico": 0.0,
+      "Mediana_Cuotas": 295.58,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 95.07,
+      "Mediana_Pagos": 400.78,
+      "Mediana_Num_Compras": 10.0,
+      "Mediana_Frec_Compra": 0.75,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G4": {
+      "Perfil": "Compras de pago único",
+      "Clientes": 1101,
+      "Porcentaje_Total": 12.3,
+      "Mediana_Compras": 370.0,
+      "Mediana_Pago_Unico": 363.71,
+      "Mediana_Cuotas": 0.0,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 372.71,
+      "Mediana_Pagos": 534.74,
+      "Mediana_Num_Compras": 3.0,
+      "Mediana_Frec_Compra": 0.17,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G5": {
+      "Perfil": "Cuotas y pago completo frecuente",
+      "Clientes": 681,
+      "Porcentaje_Total": 7.61,
+      "Mediana_Compras": 386.0,
+      "Mediana_Pago_Unico": 0.0,
+      "Mediana_Cuotas": 367.44,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 33.73,
+      "Mediana_Pagos": 475.35,
+      "Mediana_Num_Compras": 10.0,
+      "Mediana_Frec_Compra": 0.83,
+      "Mediana_Pago_Completo": 0.82
+    },
+    "G6": {
+      "Perfil": "Compras y adelantos",
+      "Clientes": 1336,
+      "Porcentaje_Total": 14.93,
+      "Mediana_Compras": 967.94,
+      "Mediana_Pago_Unico": 387.39,
+      "Mediana_Cuotas": 416.45,
+      "Mediana_Adelantos": 1361.73,
+      "Mediana_Saldo": 2250.26,
+      "Mediana_Pagos": 1657.09,
+      "Mediana_Num_Compras": 16.0,
+      "Mediana_Frec_Compra": 0.83,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G7": {
+      "Perfil": "Compras frecuentes y saldo elevado",
+      "Clientes": 1157,
+      "Porcentaje_Total": 12.93,
+      "Mediana_Compras": 1684.29,
+      "Mediana_Pago_Unico": 890.9,
+      "Mediana_Cuotas": 546.51,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 1179.16,
+      "Mediana_Pagos": 1453.12,
+      "Mediana_Num_Compras": 25.0,
+      "Mediana_Frec_Compra": 0.92,
+      "Mediana_Pago_Completo": 0.0
+    },
+    "G8": {
+      "Perfil": "Compras altas y pago completo frecuente",
+      "Clientes": 604,
+      "Porcentaje_Total": 6.75,
+      "Mediana_Compras": 2013.32,
+      "Mediana_Pago_Unico": 1134.12,
+      "Mediana_Cuotas": 588.95,
+      "Mediana_Adelantos": 0.0,
+      "Mediana_Saldo": 182.78,
+      "Mediana_Pagos": 2031.9,
+      "Mediana_Num_Compras": 26.0,
+      "Mediana_Frec_Compra": 1.0,
+      "Mediana_Pago_Completo": 0.9
+    }
+  },
+  "modality_rates_pct": {
+    "G1": {
+      "Con_Pago_Unico_Pct": 19.93,
+      "Con_Cuotas_Pct": 4.21,
+      "Con_Adelantos_Pct": 99.88
+    },
+    "G2": {
+      "Con_Pago_Unico_Pct": 42.81,
+      "Con_Cuotas_Pct": 37.77,
+      "Con_Adelantos_Pct": 44.6
+    },
+    "G3": {
+      "Con_Pago_Unico_Pct": 8.87,
+      "Con_Cuotas_Pct": 100.0,
+      "Con_Adelantos_Pct": 4.16
+    },
+    "G4": {
+      "Con_Pago_Unico_Pct": 98.27,
+      "Con_Cuotas_Pct": 8.45,
+      "Con_Adelantos_Pct": 15.99
+    },
+    "G5": {
+      "Con_Pago_Unico_Pct": 8.37,
+      "Con_Cuotas_Pct": 94.71,
+      "Con_Adelantos_Pct": 4.7
+    },
+    "G6": {
+      "Con_Pago_Unico_Pct": 77.47,
+      "Con_Cuotas_Pct": 92.07,
+      "Con_Adelantos_Pct": 100.0
+    },
+    "G7": {
+      "Con_Pago_Unico_Pct": 98.27,
+      "Con_Cuotas_Pct": 96.37,
+      "Con_Adelantos_Pct": 1.73
+    },
+    "G8": {
+      "Con_Pago_Unico_Pct": 99.83,
+      "Con_Cuotas_Pct": 77.15,
+      "Con_Adelantos_Pct": 10.76
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mplcache/
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
